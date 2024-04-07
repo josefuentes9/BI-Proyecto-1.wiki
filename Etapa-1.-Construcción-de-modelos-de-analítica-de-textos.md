@@ -126,6 +126,8 @@ https://github.com/josefuentes9/BI-Proyecto-1/blob/main/Proyecto1_Algoritmo_1.ip
 
 # Sustentación y evaluación del aporte individual.
 
+*Entendimiento y limpieza de datos: https://github.com/josefuentes9/BI-Proyecto-1/blob/main/EntendimientoyLimpieza.csv
+
 * Logistic Regresion: https://github.com/josefuentes9/BI-Proyecto-1/blob/main/Review_clasifiedLogisticRegresion.csv
 
 * Multinomial Naive Bayes: https://github.com/josefuentes9/BI-Proyecto-1/blob/main/Review_clasifiedMultinomialNaiveBayes.csv
