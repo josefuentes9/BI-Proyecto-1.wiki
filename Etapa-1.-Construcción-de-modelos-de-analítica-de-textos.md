@@ -75,6 +75,29 @@ Contacto con experto externo   al proyecto y detalles de la planeación | Se pla
 
 # Entendimiento y preparación de los datos.
 
+Al cargar el dataset podemos observar que existen 2 columnas una con el Review o comentario acerca del hotel o lugar en donde estuvieron los usuarios y la segunda con una calificacion dada al sitio. A continuacion vamos a evaluar los requerimientos de completitud, unicidad, consistencia, validez asi como ver que tan sesgado pueden estar los datos seleccionados para apartir de ello identificar las actividades de preparación que requieren los datos.
+
+Podemos observar que exiten 7875 registros en los datos con 2 columnas asociadas la primera, los reviews y la segunda el class que se puede definir como la calificacion dada al sitio
+
+* Unicidad
+Se encontraron 109 registros duplicados por lo que se procedera a eliminar estos registros ya que es muy minima la cantidad de registros duplicados.
+
+* Completitud
+Podemos ver que los datos estan completos sin ningun campo faltante o nulo por lo tanto no tendremos que hacer eliminacion de datos nulos dentro del set de datos
+
+* Consistencia
+Podemos ver que los datos no presentan problemas de consistencia en cuanto al tipo de variables manejados dentro de cada columna ya que tienen los tipos de atributos que deberian tener
+
+* Validez
+Corraboramos una vez mas que la validez en el set de datos no se incumple ya que las calificaciones tienen que ser menores o iguales a 5 y al revisar esto no hay ninguna review que exceda esa calificacion asi mismo no existe como tal un formato para las reviews por lo que cualquier tipo de string es aceptado
+
+* Sesgo
+Podemos ver que existe un poco de sesgo en los datos ya que hay una diferencia muy grande en cuanto la cantidad de reviews de calificacion 5 vs los de 1, 2, 3. Sin embargo no podemos solucionar esto puesto que requeririamos generar mas reviews para completar el dataset y que no haya tanto sesgo entre las calificaciones
+
+* Limpieza de datos
+
+* Para la limpieza de datos primero se eliminaran los datos duplicados y despues se procedera a eliminar los simbolos puesto que estos no representan mucha informacion, sin embargo se mantendran los emoticonos puesto que estos son una forma de expresar sentimientos. Asi mismo se procedera a tokenizar cada palabra y se quitaran los stopwords que son palabras que se repiten mucho pero que en general no dicen mucho del sentimiento detras del texto. Luego construiremos un bag of words basado en el numero de veces que se repite una palabra en el documento para saber cuales son las mas relevantes y se procedera a  analizar datos de texto, donde  a menudo nos encontramos con palabras que aparecen en varios documentos de ambas clases. Estas palabras que ocurren con frecuencia típicamente no contienen información útil o discriminatoria. La frecuencia de término-inversa de frecuencia de documento (tf-idf), que utilizarmeos para reducir el peso de estas palabras que ocurren con frecuencia en los vectores de características, se define como el producto de la frecuencia del término y la frecuencia inversa del documento.
+
 # Modelado y evaluación.
 
 # Resultados.
