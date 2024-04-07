@@ -17,11 +17,22 @@ En esta etapa desempeñan principalmente el rol de científico de datos. Cada gr
 
 #### a)	Definición de los objetivos y criterios de éxito desde el punto de vista del negocio. En este punto debe incluir para uno de los actores del sector turismo el que se enmarca este proyecto, el impacto que puede tener en Colombia este proyecto.
 
+Definicion de objetivos:
 * Mejorar la eficiencia y precisión en la toma de decisiones relacionadas con el sector turismo en Colombia.
 * Optimizar la experiencia del usuario final al proporcionar herramientas analíticas intuitivas y de fácil acceso.
 * Incrementar la competitividad de las empresas turísticas colombianas al permitirles utilizar datos para personalizar y mejorar sus servicios.
 * Facilitar la identificación de tendencias y patrones en el comportamiento de los turistas, lo que puede ayudar a desarrollar estrategias de marketing más efectivas.
 * Impulsar el crecimiento económico del sector turismo en Colombia al aumentar la satisfacción del cliente y promover la retención de clientes.
+
+Criterios de exito:
+
+* Mejora en la precisión de las predicciones y recomendaciones ofrecidas por el modelo analítico.
+* Incremento en la satisfacción del cliente y retroalimentación positiva de los usuarios finales.
+* Aumento en los ingresos generados por las empresas turísticas que utilizan la solución analítica desarrollada.
+
+Impacto que puede tener en Colombia este proyecto:
+
+* La implementación de soluciones analíticas puede ayudar a las empresas turísticas colombianas a competir de manera más efectiva a nivel nacional e internacional al ofrecer servicios más personalizados y adaptados a las necesidades de los turistas. Este tambien podria generar  el crecimiento del sector turismo como resultado de la mejora en la calidad de los servicios y la experiencia del usuario, lo cual, puede conducir a la creación de nuevos empleos en diversas áreas, desde la atención al cliente hasta el análisis de datos. Por ultimo, esto podria contribuir al desarrollo económico de regiones específicas del país, promoviendo la inversión en infraestructura turística y generando oportunidades de empleo en áreas que históricamente han sido menos desarrolladas.
 
 #### b)	Descripción del enfoque analítico para alcanzar los objetivos del negocio.
 
