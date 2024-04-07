@@ -100,7 +100,24 @@ Podemos ver que existe un poco de sesgo en los datos ya que hay una diferencia m
 
 # Modelado y evaluación.
 
+Para el modelado y evaluacion primeros se usaran los 4 modelos mencionados anteriormente en el enfoque analitico para ver cual es el que tiene un mayor puntaje en precision, f1-score y recall con el fin de usar el mas preciso de todos asi mismo se utilizara un set de datos de prueba para que estos generen calificaciones de las reviews proporcionados y evaluar que tan correctos pueden ser.
+
+A continuacion se presentaran las razones por las que se escogieron estos 4 algoritmos
+
+* Se escogio El modelo logistico de regresion ya que es una opcion atractiva para el proyecto analítico en el sector turismo en Colombia debido a su capacidad para predecir variables binarias de manera eficiente, interpretar probabilidades, su flexibilidad y robustez, así como su amplia aplicabilidad en diversas situaciones dentro de la industria turística.
+
+* Se escogio el modelo de Naive Bayes debido a su eficiencia computacional, simplicidad, capacidad para manejar datos desbalanceados y categóricos, así como su buen desempeño en conjuntos de datos pequeños.
+
+* Se escogio el modelo de Random forest debido a su alta precisión, capacidad para manejar datos desbalanceados, flexibilidad, robustez y escalabilidad. Al implementar este modelo, las empresas turísticas pueden obtener insights más precisos y útiles para mejorar la experiencia del cliente, optimizar sus servicios y tomar decisiones informadas basadas en datos.
+
+*implicidad, flexibilidad y capacidad para capturar patrones locales en los datos. Sin embargo, este posee limitaciones que pueden llegar a afectar los resultados.
+
+https://github.com/josefuentes9/BI-Proyecto-1/blob/main/Proyecto1_Algoritmo_1.ipynb
+
 # Resultados.
+
+Como se pudo ver en el Jupyter notebook tuvimos resultados muy buenos en cuanto a la precision, recall y f1-score en los  algoritmos de random forest, logisitic regresion y Naive Bayes, sin embargo en cuanto al algoritmo de Nearest Neighbour este tuvo una precision, recall y f1-score demasiado bajos ya que seria mas acertado tirar una moneda y acertar la calificacion de los reviews si se usa Nearest Neighbour. Ademas se crearon graficos de torta y word cloud para poder ver la distribucion de las reseñas y tambien las palabras mas usadas en cada calificacion, de esto podemos sacar informacion como que cosas son las que mas evaluan los usuarios a la hora de viajar a un sitio. En este caso las palabras mas comunes fueron Hotel, Habitacion, Personal, Servicio, Restaurante - Comida, Ciudad - Lugar. Por lo tanto serian características de sitios turísticos que los hacen atractivos para turistas y que pueden generar una impresion negativo o positiva en una review. haciendo que estas que caracteristicas sean un aspecto a mejorar si quieren atraer mas turistas
+
 
 # Mapa de actores relacionado con el producto de datos creado.
 
