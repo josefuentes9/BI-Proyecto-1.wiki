@@ -15,7 +15,13 @@ En esta etapa desempeñan principalmente el rol de científico de datos. Cada gr
 
 # Entendimiento del negocio y enfoque analítico.
 
-#### a)	Definición de los objetivos y criterios de éxito desde el punto de vista del negocio. En este punto debe incluir para uno de los actores del sector turismo el que se enmarca este proyecto, el impacto que puede tener en Colombia este proyecto. 
+#### a)	Definición de los objetivos y criterios de éxito desde el punto de vista del negocio. En este punto debe incluir para uno de los actores del sector turismo el que se enmarca este proyecto, el impacto que puede tener en Colombia este proyecto.
+
+* Mejorar la eficiencia y precisión en la toma de decisiones relacionadas con el sector turismo en Colombia.
+* Optimizar la experiencia del usuario final al proporcionar herramientas analíticas intuitivas y de fácil acceso.
+* Incrementar la competitividad de las empresas turísticas colombianas al permitirles utilizar datos para personalizar y mejorar sus servicios.
+* Facilitar la identificación de tendencias y patrones en el comportamiento de los turistas, lo que puede ayudar a desarrollar estrategias de marketing más efectivas.
+* Impulsar el crecimiento económico del sector turismo en Colombia al aumentar la satisfacción del cliente y promover la retención de clientes.
 
 #### b)	Descripción del enfoque analítico para alcanzar los objetivos del negocio.
 
