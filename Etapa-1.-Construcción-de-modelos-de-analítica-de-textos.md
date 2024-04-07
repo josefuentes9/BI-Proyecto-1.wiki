@@ -1,10 +1,16 @@
-# Objetivos
+# Enunciado.
+
+El desarrollo de soluciones analíticas basadas en modelos analíticos para una organización incluye la participación de diferentes roles. En particular, en ese proceso de desarrollo, haremos énfasis en los roles del científico de datos, ingeniero de datos e ingeniero de
+software. El científico de datos tiene la responsabilidad de seguir un proceso replicable y de calidad, para entender los datos, prepararlos, construir el modelo analítico y evaluarlo, tanto a nivel cuantitativo como cualitativo. Este proceso se realizado en gran medida en la etapa 1 de este proyecto. Por su parte, el ingeniero de datos tiene la responsabilidad de tomar el resultado entregado por el científico de datos, completarlo incluyendo elementos como pruebas, organización de código, validación de atributos de calidad (e.g., eficiencia), además de persistir el modelo generado en un repositorio específico para este fin. Adicionalmente, deben extender el código para incluir el registro o log, que permita en caso de falla, revisar las entradas al modelo, los datos utilizados para el entrenamiento y prueba del modelo y el resultado de la preparación. Finalmente, el ingeniero de software toma ese
+resultado como entrada de la aplicación web o móvil que debe diseñar y construir. Esta aplicación es utilizada por el usuario final para ingresar su solicitud al modelo, interactuar con el resultado y apoyar sus acciones o decisiones.
+
+# Objetivos.
 
 * Aplicar la metodología de analítica de textos para la construcción de soluciones de analítica alineadas con los objetivos de organizaciones en un contexto de aplicación.
  
 * Planear la interacción con un grupo interdisciplinario para identificar usuarios y posibles herramientas a desarrollar que faciliten la interacción del resultado del modelo analítico desarrollado.
 
-# Descripción de la etapa 1 
+# Descripción de la etapa 1.
 En esta etapa desempeñan principalmente el rol de científico de datos. Cada grupo debe trabajar con reseñas de sitios turísticos y calificaciones dadas a los mismos para construir un modelo analítico que permita realizar la calificación automática de nuevas reseñas, con un alto nivel de precisión y de sensibilidad (recall). De igual manera, deben describir las palabras seleccionadas para representar las reseñas, las cuales corresponden a las variables a utilizar en el modelo analítico.
 
 # Entendimiento del negocio y enfoque analítico.
