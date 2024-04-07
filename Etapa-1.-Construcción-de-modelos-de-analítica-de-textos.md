@@ -55,9 +55,14 @@ La cuarta etapa seria la validacion y evaluacion de los modelos analiticos imple
 
 En esta etapa se validan y evalúan los modelos analíticos para garantizar su precisión y relevancia en la toma de decisiones. Esto puede implicar el uso de conjuntos de datos de prueba y técnicas de validación cruzada para evaluar el rendimiento de los modelos en situaciones del mundo real.
 
-La quinta y ultima etapa seria la implementacion y despliegue de la solucion la cual posteriormente hacer monitoreos y mantenimiento
+La quinta y ultima etapa seria la implementacion y despliegue de la solucion la cual posteriormente hacer monitoreos y mantenimiento.
 
 #### c)	Nombres de los estudiantes del curso de estadística con los cuales va a interactuar para validar el enfoque que le está dando el proyecto, a nivel de actor del sector que se verá beneficiado del proyecto, los impactos esperados y la formalidad a utilizar al momento de presentar resultados del modelo analítico construido. Adicionalmente, debe incluir a nivel de planeación, la fecha en que se reunirá con esos estudiantes y el canal que utilizará para socializar el resultado de esta etapa 1 e iniciar el trabajo de la etapa2. Incluya los elementos solicitados en la siguiente tabla:
+
+Nombres de los estudiantes del curso de estadística:
+* Matias Bayona Henao
+* Laura Rivera Zuluaga
+Runion socializacion de los resultados e iniciar el trabajo de la etapa 2: 08/04/2024
 
 # Entendimiento y preparación de los datos.
 
