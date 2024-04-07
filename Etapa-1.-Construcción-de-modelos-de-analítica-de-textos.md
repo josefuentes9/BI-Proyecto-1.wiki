@@ -116,9 +116,20 @@ https://github.com/josefuentes9/BI-Proyecto-1/blob/main/Proyecto1_Algoritmo_1.ip
 
 # Resultados.
 
-Como se pudo ver en el Jupyter notebook tuvimos resultados muy buenos en cuanto a la precision, recall y f1-score en los  algoritmos de random forest, logisitic regresion y Naive Bayes, sin embargo en cuanto al algoritmo de Nearest Neighbour este tuvo una precision, recall y f1-score demasiado bajos ya que seria mas acertado tirar una moneda y acertar la calificacion de los reviews si se usa Nearest Neighbour. Ademas se crearon graficos de torta y word cloud para poder ver la distribucion de las reseñas y tambien las palabras mas usadas en cada calificacion, de esto podemos sacar informacion como que cosas son las que mas evaluan los usuarios a la hora de viajar a un sitio. En este caso las palabras mas comunes fueron Hotel, Habitacion, Personal, Servicio, Restaurante - Comida, Ciudad - Lugar. Por lo tanto serian características de sitios turísticos que los hacen atractivos para turistas y que pueden generar una impresion negativo o positiva en una review. haciendo que estas que caracteristicas sean un aspecto a mejorar si quieren atraer mas turistas. Por ultimo, pudimos observar que hay un sesgo en las reviews puesto que existen mas reviews positivas que negaticvas
+Como se pudo ver en el Jupyter notebook tuvimos resultados muy buenos en cuanto a la precision, recall y f1-score en los  algoritmos de random forest, logisitic regresion y Naive Bayes, sin embargo en cuanto al algoritmo de Nearest Neighbour este tuvo una precision, recall y f1-score demasiado bajos ya que seria mas acertado tirar una moneda y acertar la calificacion de los reviews si se usa Nearest Neighbour. Ademas se crearon graficos de torta y word cloud para poder ver la distribucion de las reseñas y tambien las palabras mas usadas en cada calificacion, de esto podemos sacar informacion como que cosas son las que mas evaluan los usuarios a la hora de viajar a un sitio. En este caso las palabras mas comunes fueron Hotel, Habitacion, Personal, Servicio, Restaurante - Comida, Ciudad - Lugar. Por lo tanto serian características de sitios turísticos que los hacen atractivos para turistas y que pueden generar una impresion negativo o positiva en una review. haciendo que estas que caracteristicas sean un aspecto a mejorar si quieren atraer mas turistas. Por ultimo, pudimos observar que hay un sesgo en los datos puesto que existen mas reviews positivas que negativas lo que hace dificil identificar la calificacion de una review.
 
+Gracias a los resultados de este analisis pudimos Incrementar la competitividad de las empresas turísticas colombianas al permitirles utilizar datos para personalizar y mejorar sus servicios. ya que como se menciono anteriormente en las palabras mas comunes de las reseñas podemos ver que es lo que verdaderamente afecta al usuario lo que puede usarlo para mejorar sus servicios o personalizar estos. Ademas se logro facilitar las tendencias y patrones en el comportamiento de los turistas.
+
+https://github.com/josefuentes9/BI-Proyecto-1/blob/main/Proyecto1_Algoritmo_1.ipynb
 
 # Mapa de actores relacionado con el producto de datos creado.
 
 # Sustentación y evaluación del aporte individual.
+
+* Logistic Regresion: https://github.com/josefuentes9/BI-Proyecto-1/blob/main/Review_clasifiedLogisticRegresion.csv
+
+* Multinomial Naive Bayes: https://github.com/josefuentes9/BI-Proyecto-1/blob/main/Review_clasifiedMultinomialNaiveBayes.csv
+
+* Random Forest: https://github.com/josefuentes9/BI-Proyecto-1/blob/main/Review_clasifiedRandomforest.csv
+
+* Nearest Neighbors: https://github.com/josefuentes9/BI-Proyecto-1/blob/main/Review_clasifiedK-NearestNeighborsClassifier.csv
