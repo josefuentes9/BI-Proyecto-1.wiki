@@ -22,6 +22,7 @@ Definicion de objetivos:
 * Optimizar la experiencia del usuario final al proporcionar herramientas analíticas intuitivas y de fácil acceso.
 * Incrementar la competitividad de las empresas turísticas colombianas al permitirles utilizar datos para personalizar y mejorar sus servicios.
 * Facilitar la identificación de tendencias y patrones en el comportamiento de los turistas, lo que puede ayudar a desarrollar estrategias de marketing más efectivas.
+
 * Impulsar el crecimiento económico del sector turismo en Colombia al aumentar la satisfacción del cliente y promover la retención de clientes.
 
 Criterios de exito:
@@ -35,6 +36,26 @@ Impacto que puede tener en Colombia este proyecto:
 * La implementación de soluciones analíticas puede ayudar a las empresas turísticas colombianas a competir de manera más efectiva a nivel nacional e internacional al ofrecer servicios más personalizados y adaptados a las necesidades de los turistas. Este tambien podria generar  el crecimiento del sector turismo como resultado de la mejora en la calidad de los servicios y la experiencia del usuario, lo cual, puede conducir a la creación de nuevos empleos en diversas áreas, desde la atención al cliente hasta el análisis de datos. Por ultimo, esto podria contribuir al desarrollo económico de regiones específicas del país, promoviendo la inversión en infraestructura turística y generando oportunidades de empleo en áreas que históricamente han sido menos desarrolladas.
 
 #### b)	Descripción del enfoque analítico para alcanzar los objetivos del negocio.
+
+Para alcanzar los objetivos de negocio se propone un enfoque dividido en varias etapas clave.
+
+La primera seria la de Entendimiento del negocio y definición de objetivos: 
+
+En esta etapa, es crucial entender las necesidades específicas del sector turismo en Colombia, así como los desafíos y oportunidades existentes. Se deben definir claramente los objetivos del proyecto, como mejorar la eficiencia en la toma de decisiones, personalizar la experiencia del usuario, y aumentar la competitividad de las empresas turísticas.
+
+La segunda seria la recopilacion y preparacion de los datos
+
+En esta etapa, se recolectan y preparan los datos relevantes para el análisis. En este caso serian las reviews y sus calificaciones.
+
+La tercera etapa seria hacer un analisis exploratorio de los datos:
+
+En esta etapa se busca identificar patrones, tendencias y relaciones significativas. Esto puede implicar el uso de técnicas estadísticas y visualización de datos para comprender mejor el comportamiento de los turistas, las preferencias de los clientes y otros factores relevantes.
+
+La cuarta etapa seria la validacion y evaluacion de los modelos analiticos implementados:
+
+En esta etapa se validan y evalúan los modelos analíticos para garantizar su precisión y relevancia en la toma de decisiones. Esto puede implicar el uso de conjuntos de datos de prueba y técnicas de validación cruzada para evaluar el rendimiento de los modelos en situaciones del mundo real.
+
+La quinta y ultima etapa seria la implementacion y despliegue de la solucion la cual posteriormente hacer monitoreos y mantenimiento
 
 #### c)	Nombres de los estudiantes del curso de estadística con los cuales va a interactuar para validar el enfoque que le está dando el proyecto, a nivel de actor del sector que se verá beneficiado del proyecto, los impactos esperados y la formalidad a utilizar al momento de presentar resultados del modelo analítico construido. Adicionalmente, debe incluir a nivel de planeación, la fecha en que se reunirá con esos estudiantes y el canal que utilizará para socializar el resultado de esta etapa 1 e iniciar el trabajo de la etapa2. Incluya los elementos solicitados en la siguiente tabla:
 
