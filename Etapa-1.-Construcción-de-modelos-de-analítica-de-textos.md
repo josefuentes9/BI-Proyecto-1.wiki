@@ -124,6 +124,13 @@ https://github.com/josefuentes9/BI-Proyecto-1/blob/main/Proyecto1_Algoritmo_1.ip
 
 # Mapa de actores relacionado con el producto de datos creado.
 
+Rol dentro de la empresa | Tipo de actor | Beneficio | Riesgo
+-- | -- | -- | --
+Cadenas hoteleras | Usuario-cliente- Proveedor | Apoya la labor dar un servicio   de calidad así como tener información de los clientes | Si el modelo es preciso puede   llegar a dar información no veraz en las cuales no hay que mejorar o asignar   dinero para la mejora
+COTELCO | Financiador | Asignación de presupuesto basado   en los sitios que tienen mas probabilidad de generar ganancias. | En caso de que el modelo no   funcione generaría perdidas por la mala asignación de fondos.
+Turista | Beneficiado | Recibe un servicio mejorado a   la hora de viajar a diferentes partes ya que los hoteles con la información proveerán   un mejor servicio en cuanto a las características que haya que mejorar | El turista deja reseñas   negativas acerca del sitio que puede influenciar a personas en el futuro a no   volver a ese sitio.
+
+
 # Sustentación y evaluación del aporte individual.
 
 *Entendimiento y limpieza de datos: https://github.com/josefuentes9/BI-Proyecto-1/blob/main/EntendimientoyLimpieza.csv
