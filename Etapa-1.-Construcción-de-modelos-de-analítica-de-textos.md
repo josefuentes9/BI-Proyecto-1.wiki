@@ -60,8 +60,11 @@ La quinta y ultima etapa seria la implementacion y despliegue de la solucion la 
 #### c)	Nombres de los estudiantes del curso de estadística con los cuales va a interactuar para validar el enfoque que le está dando el proyecto, a nivel de actor del sector que se verá beneficiado del proyecto, los impactos esperados y la formalidad a utilizar al momento de presentar resultados del modelo analítico construido. Adicionalmente, debe incluir a nivel de planeación, la fecha en que se reunirá con esos estudiantes y el canal que utilizará para socializar el resultado de esta etapa 1 e iniciar el trabajo de la etapa2. Incluya los elementos solicitados en la siguiente tabla:
 
 Nombres de los estudiantes del curso de estadística:
+
 * Matias Bayona Henao
+
 * Laura Rivera Zuluaga
+
 Runion socializacion de los resultados e iniciar el trabajo de la etapa 2: 08/04/2024
 
 # Entendimiento y preparación de los datos.
