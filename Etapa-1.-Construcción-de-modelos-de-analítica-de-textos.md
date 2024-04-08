@@ -122,6 +122,8 @@ Gracias a los resultados de este analisis pudimos Incrementar la competitividad 
 
 https://github.com/josefuentes9/BI-Proyecto-1/blob/main/Proyecto1_Algoritmo_1.ipynb
 
+Video: https://youtu.be/SPBidr470gg
+
 # Mapa de actores relacionado con el producto de datos creado.
 
 Rol dentro de la empresa | Tipo de actor | Beneficio | Riesgo
