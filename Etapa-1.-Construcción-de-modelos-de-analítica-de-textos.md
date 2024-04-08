@@ -110,7 +110,7 @@ A continuacion se presentaran las razones por las que se escogieron estos 4 algo
 
 * Se escogio el modelo de Random forest debido a su alta precisión, capacidad para manejar datos desbalanceados, flexibilidad, robustez y escalabilidad. Al implementar este modelo, las empresas turísticas pueden obtener insights más precisos y útiles para mejorar la experiencia del cliente, optimizar sus servicios y tomar decisiones informadas basadas en datos.
 
-*implicidad, flexibilidad y capacidad para capturar patrones locales en los datos. Sin embargo, este posee limitaciones que pueden llegar a afectar los resultados.
+*Se escogio Near Neighbout implicidad, flexibilidad y capacidad para capturar patrones locales en los datos. Sin embargo, este posee limitaciones que pueden llegar a afectar los resultados.
 
 https://github.com/josefuentes9/BI-Proyecto-1/blob/main/Proyecto1_Algoritmo_1.ipynb
 
