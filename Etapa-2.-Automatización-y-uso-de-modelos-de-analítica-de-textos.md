@@ -29,3 +29,13 @@ Esta retroalimentación continua de los clientes es fundamental para la mejora c
 
 Esto podría tener un impacto significativo en varios frentes. En primer lugar, en el área de marketing, ya que tener revisiones positivas implicaría que el lugar es de alta calidad, lo que facilitaría su promoción y venta al mostrar esas críticas favorables. Además, en el ámbito económico, el aumento en el número de clientes resultaría en mayores ingresos para los negocios, lo que impulsaría su rentabilidad y crecimiento
 
+## 3. Resultados
+La aplicación MVP desarrollada es una página para dejar comentarios o reseñas sobre el lugar. Al ingresar una reseña, el usuario proporcionará una calificación y tendrá la opción de confirmar si la evaluación del modelo es precisa o no. Si se confirma como precisa, el modelo guardará la información junto con la calificación proporcionada en una base de datos SQLite. Estos datos se utilizarán para retroalimentar el modelo y mejorar la precisión de las predicciones. Esta elección se hizo debido a la falta de datos de entrenamiento; capturar más datos ayudará a obtener estimaciones más precisas. En una segunda etapa, se eliminará el botón de confirmación y se dejará solo el espacio para escribir la reseña. Esto sería ventajoso para el turista, ya que no tendría que escribir explícitamente la calificación; esta se proporcionaría automáticamente y no habría mucha ambigüedad entre las calificaciones. 
+
+A continuación hay imágenes acerca de la aplicación construida:
+![image](https://github.com/josefuentes9/BI-Proyecto-1/assets/53950964/d38f3dc4-b09f-4a4c-947d-c15e3a1c37f0)
+![image](https://github.com/josefuentes9/BI-Proyecto-1/assets/53950964/24c1e0d3-cd94-4d6a-b9ae-8616ada17ed8)
+![image](https://github.com/josefuentes9/BI-Proyecto-1/assets/53950964/a6c74775-433c-44c7-9e04-0cefa2cb16f0)
+
+
+
