@@ -19,6 +19,8 @@ d) Desarrollo de la API con Flask:
 * Definición de rutas y métodos para interactuar con el modelo. (@app.route('/'), @app.route('/results', methods=['POST']), '/thanks', methods=['POST'])
 * Implementación de endpoints para recibir solicitudes de los usuarios y devolver respuestas basadas en las predicciones del modelo.
 
+Codigo de los pipelines implementados en el Notebook: https://github.com/josefuentes9/BI-Proyecto-1/blob/main/Proyecto1_Algoritmo_1_Parte_2.ipynb
+Codigo de la aplicacion: https://github.com/josefuentes9/BI-Proyecto-1/tree/main/BI-Project1
 ## 2. Desarrollo de la aplicación y justificación.
 
 Se definió que el usuario/rol de la organización que utilizará la aplicación será cualquier entidad o empresa vinculada a la gestión de servicios turísticos, como hoteles, agencias de viajes, plataformas de reserva en línea, destinos turísticos, entre otros. Estas entidades podrían emplear la aplicación para analizar y comprender mejor las opiniones de los clientes, identificar áreas de mejora y tomar decisiones informadas para mejorar la experiencia del cliente, aumentando así su satisfacción y fidelidad. 
