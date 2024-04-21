@@ -39,5 +39,7 @@ A continuación hay imágenes acerca de la aplicación construida:
 ![image](https://github.com/josefuentes9/BI-Proyecto-1/assets/53950964/24c1e0d3-cd94-4d6a-b9ae-8616ada17ed8)
 ![image](https://github.com/josefuentes9/BI-Proyecto-1/assets/53950964/a6c74775-433c-44c7-9e04-0cefa2cb16f0)
 
+Video Parte 2: https://youtu.be/JBseEpik578
+
 
 
